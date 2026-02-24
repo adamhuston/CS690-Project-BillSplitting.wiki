@@ -41,16 +41,48 @@ What the system must achieve to deliver value.
 
 ## 0.3 - Use Cases
 ### **UC1**: Record a debt
+**Primary Actor**: User
+**Trigger**: User wants to document that someone owes them money
 
-- [FR1]() - A debt shall have a payee or lender
-- [FR2]() - A debt shall have a debtor
-- [FR3]() - A debt shall have an amount
-- [FR4]() - A debt shall have a date
-- [NFR1]()
+#### UC1 Functional Requirements
+- [UC1-FR1]() - The user can create a debt with the system
+- [UC1-FR2]() - A debt shall have a debtor
+- [UC1-FR3]() - A debt shall include a creditor (default is the user)
+- [UC1-FR4]() - A debt shall have an amount
+- [UC1-FR5]() - A debt shall include a date
+- [UC1-FR6]() - A debt shall include a unique ID
+- [UC1-FR7]() - A debt may include a human-readable description
 
-### **UC2**: Record a payment
+### **UC2**: Record a credit
+**Primary Actor**: User
+**Trigger**: User receives a payment
 
+#### UC2 Functional Requirements
+- [UC2-FR1]() - A credit shall have a corresponding debt
+- [UC2-FR1]() - A credit shall have a corresponding debt
+- [UC2-FR1]() - A credit shall have a corresponding debt
+- [UC2-FR1]() - A credit shall have a corresponding debt
+- [UC2-FR1]() - A credit shall have a corresponding debt
 
+### **UC3**: Record a bill
+**Primary Actor**: User
+**Trigger**: User receives a payment
 
-### **UC3**: View a summary of transactions
+#### UC3 Functional Requirements
+- [UC3-FR1]() - A bill shall have a payee
+- [UC2-FR1]() - A credit shall have a corresponding debt
+- [UC2-FR1]() - A credit shall have a corresponding debt
+- [UC2-FR1]() - A credit shall have a corresponding debt
+- [UC2-FR1]() - A credit shall have a corresponding debt
+
+### **UC3**: View summaries of transactions
+**Primary Actor**: User
+**Trigger**: User receives a payment
+
+#### UC4 Functional Requirements
+- [UC3-FR1]() - A bill shall have a payee
+- [UC2-FR1]() - A credit shall have a corresponding debt
+- [UC2-FR1]() - A credit shall have a corresponding debt
+- [UC2-FR1]() - A credit shall have a corresponding debt
+- [UC2-FR1]() - A credit shall have a corresponding debt
 
