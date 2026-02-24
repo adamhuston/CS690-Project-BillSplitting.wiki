@@ -120,13 +120,42 @@ What the system must achieve to deliver value.
 
 ## 0.6 - Prioritization
 
-``BR1``
-`` |``
-`` |- UC1-``
-`` |   |-FR1``
-`` |   |-FR2``
-`` |   |-FR3``
-``.|   |-FR4``
-``|- UC2``
-``|- UC3``
-``|- UC4``
+``
+BR1
+ |
+ |- UC1
+ |   |-FR1
+ |   |-FR2
+ |   |-FR3
+ |   |-FR4
+ |   |-FR5
+ |   |-FR6
+ |   |-FR7
+ |- UC2
+ |   |-FR1
+ |   |-FR2
+ |   |-FR3
+ |   |-FR4
+ |   |-FR5
+ |   |-FR6
+ |   |-FR7
+ |- UC3
+ |   |-FR1
+ |   |-FR2
+ |   |-FR3
+ |   |-FR4
+ |   |-FR5
+ |   |-FR6
+ |   |-FR7
+ |- UC4
+ |   |-FR1
+ |   |-FR2
+ |   |-FR3
+ |   |-FR4
+ |   |-FR5
+ |- NFR1
+ |- NFR2
+ |- NFR3
+ |- NFR4
+ |- NFR5
+``
