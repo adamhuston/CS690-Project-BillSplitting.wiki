@@ -38,6 +38,11 @@ What the system must achieve to deliver value.
      - **Success Criteria**: The system shall reduce time spent managing personal debts by 50%
 
 ## 0.3 - Use Cases
+**Definitions**
+- *Debt*: A financial obligation owed to the user
+- *Payment*: A financial transaction that reduces one or more debts
+- *Bill*: A shared expense that generates debts among participants
+
 ### **UC1**: Record a debt
 
 **Primary Actor**: User
@@ -45,10 +50,10 @@ What the system must achieve to deliver value.
 **Trigger**: User wants to document that someone owes them money
 
 #### UC1 Functional Requirements
-- [UC1-FR1]() - The user can create a debt with the system
+- [UC1-FR1]() - The system shall allow the user to create a debt
 - [UC1-FR2]() - A debt shall have a debtor
 - [UC1-FR3]() - A debt shall include a creditor (default is the user)
-- [UC1-FR4]() - A debt shall have an amount
+- [UC1-FR4]() - A debt shall have an amount greater than 0
 - [UC1-FR5]() - A debt shall include a date
 - [UC1-FR6]() - A debt shall include a unique ID
 - [UC1-FR7]() - A debt may include a human-readable description
@@ -62,10 +67,11 @@ What the system must achieve to deliver value.
 #### UC2 Functional Requirements
 - [UC2-FR1]() - The user shall record a payment with the system
 - [UC2-FR2]() - A payment shall be linked to one or more debts
-- [UC2-FR3]() - A payment shall have an amount
+- [UC2-FR3]() - A payment shall have an amount greater than 0
 - [UC2-FR4]() - A payment shall have a date
 - [UC2-FR5]() - The system shall update the remaining balance of the linked debts
 - [UC2-FR6]() - The system shall mark a debt as "Settled" when fully paid
+- [UC2-FR7]() - The system shall allow partial payments towards a debt
 
 ### **UC3**: Record a bill
 
@@ -74,8 +80,8 @@ What the system must achieve to deliver value.
 **Trigger**: User pays a shared expense
 
 #### UC3 Functional Requirements
-- [UC3-FR1]() - The user shall be able to create a bill
-- [UC3-FR2]() - A bill shall include a total amount
+- [UC3-FR1]() - The system shall allow the user to create a bill
+- [UC3-FR2]() - A bill shall include a total amount greater than 0
 - [UC3-FR3]() - A bill shall include a date
 - [UC3-FR4]() - A bill shall include a unique ID
 - [UC3-FR5]() - A bill shall include one or more participants
@@ -86,7 +92,7 @@ What the system must achieve to deliver value.
 
 **Primary Actor**: User
 
-**Trigger**: User receives a payment
+**Trigger**: User wants to review outstanding balances or transaction history.
 
 #### UC4 Functional Requirements
 - [UC4-FR1]() - The system shall display all outstanding debts
