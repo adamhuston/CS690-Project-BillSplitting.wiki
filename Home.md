@@ -49,7 +49,7 @@ What the system must achieve to deliver value.
 
 **Trigger**: User wants to document that someone owes them money
 
-#### UC1 Functional Requirements
+**UC1 Functional Requirements**
 - [UC1-FR1]() - The system shall allow the user to create a debt
 - [UC1-FR2]() - A debt shall have a debtor
 - [UC1-FR3]() - A debt shall include a creditor (default is the user)
@@ -64,7 +64,7 @@ What the system must achieve to deliver value.
 
 **Trigger**: User receives a payment
 
-#### UC2 Functional Requirements
+**UC2 Functional Requirements**
 - [UC2-FR1]() - The user shall record a payment with the system
 - [UC2-FR2]() - A payment shall be linked to one or more debts
 - [UC2-FR3]() - A payment shall have an amount greater than 0
@@ -79,7 +79,7 @@ What the system must achieve to deliver value.
 
 **Trigger**: User pays a shared expense
 
-#### UC3 Functional Requirements
+**UC3 Functional Requirements**
 - [UC3-FR1]() - The system shall allow the user to create a bill
 - [UC3-FR2]() - A bill shall include a total amount greater than 0
 - [UC3-FR3]() - A bill shall include a date
@@ -94,7 +94,7 @@ What the system must achieve to deliver value.
 
 **Trigger**: User wants to review outstanding balances or transaction history.
 
-#### UC4 Functional Requirements
+**UC4 Functional Requirements**
 - [UC4-FR1]() - The system shall display all outstanding debts
 - [UC4-FR2]() - The system shall display the total amount owed to the user
 - [UC4-FR3]() - The system shall display total amount the user owes others
