@@ -50,13 +50,13 @@ What the system must achieve to deliver value.
 **Trigger**: User wants to document that someone owes them money
 
 **UC1 Functional Requirements**
-- [UC1-FR1]() - The system shall allow the user to create a debt
-- [UC1-FR2]() - A debt shall have a debtor
-- [UC1-FR3]() - A debt shall include a creditor (default is the user)
-- [UC1-FR4]() - A debt shall have an amount greater than 0
-- [UC1-FR5]() - A debt shall include a date
-- [UC1-FR6]() - A debt shall include a unique ID
-- [UC1-FR7]() - A debt may include a human-readable description
+- [UC1-FR1](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/1) - The system shall allow the user to create a debt
+- [UC1-FR2](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/2) - A debt shall have a debtor
+- [UC1-FR3](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/3) - A debt shall include a creditor (default is the user)
+- [UC1-FR4](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/4) - A debt shall have an amount greater than 0
+- [UC1-FR5](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/5) - A debt shall include a date
+- [UC1-FR6](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/6) - A debt shall include a unique ID
+- [UC1-FR7](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/7) - A debt may include a human-readable description
 
 ### **UC2**: Record a Payment
 
@@ -65,13 +65,13 @@ What the system must achieve to deliver value.
 **Trigger**: User receives a payment
 
 **UC2 Functional Requirements**
-- [UC2-FR1]() - The user shall record a payment with the system
-- [UC2-FR2]() - A payment shall be linked to one or more debts
-- [UC2-FR3]() - A payment shall have an amount greater than 0
-- [UC2-FR4]() - A payment shall have a date
-- [UC2-FR5]() - The system shall update the remaining balance of the linked debts
-- [UC2-FR6]() - The system shall mark a debt as "Settled" when fully paid
-- [UC2-FR7]() - The system shall allow partial payments towards a debt
+- [UC2-FR1](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/8) - The user shall record a payment with the system
+- [UC2-FR2](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/9) - A payment shall be linked to one or more debts
+- [UC2-FR3](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/10) - A payment shall have an amount greater than 0
+- [UC2-FR4](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/11) - A payment shall have a date
+- [UC2-FR5](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/12) - The system shall update the remaining balance of the linked debts
+- [UC2-FR6](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/13) - The system shall mark a debt as "Settled" when fully paid
+- [UC2-FR7](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/14) - The system shall allow partial payments towards a debt
 
 ### **UC3**: Record a bill
 
@@ -80,13 +80,13 @@ What the system must achieve to deliver value.
 **Trigger**: User pays a shared expense
 
 **UC3 Functional Requirements**
-- [UC3-FR1]() - The system shall allow the user to create a bill
-- [UC3-FR2]() - A bill shall include a total amount greater than 0
-- [UC3-FR3]() - A bill shall include a date
-- [UC3-FR4]() - A bill shall include a unique ID
-- [UC3-FR5]() - A bill shall include one or more participants
-- [UC3-FR6]() - The system shall calculate each participant's share
-- [UC3-FR7]() - The system shall generate corresponding debts for each participant
+- [UC3-FR1](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/15) - The system shall allow the user to create a bill
+- [UC3-FR2](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/16) - A bill shall include a total amount greater than 0
+- [UC3-FR3](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/17) - A bill shall include a date
+- [UC3-FR4](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/18) - A bill shall include a unique ID
+- [UC3-FR5](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/19) - A bill shall include one or more participants
+- [UC3-FR6](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/20) - The system shall calculate each participant's share
+- [UC3-FR7](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/21) - The system shall generate corresponding debts for each participant
 
 ### **UC4**: View summaries of transactions
 
@@ -95,16 +95,16 @@ What the system must achieve to deliver value.
 **Trigger**: User wants to review outstanding balances or transaction history.
 
 **UC4 Functional Requirements**
-- [UC4-FR1]() - The system shall display all outstanding debts
-- [UC4-FR2]() - The system shall display the total amount owed to the user
-- [UC4-FR3]() - The system shall display total amount the user owes others
-- [UC4-FR4]() - The system shall allow filtering by person
-- [UC4-FR5]() - The system shall display transaction history
+- [UC4-FR1](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/22) - The system shall display all outstanding debts
+- [UC4-FR2](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/23) - The system shall display the total amount owed to the user
+- [UC4-FR3](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/24) - The system shall display total amount the user owes others
+- [UC4-FR4](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/25) - The system shall allow filtering by person
+- [UC4-FR5](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/25) - The system shall display transaction history
 
 ### Non-functional Requirements
 
-- [NFR1]() - The system shall persist data between sessions
-- [NFR2]() - The system shall load data in under 2 seconds
-- [NFR3]() - The system shall prevent invalid numeric input
-- [NFR4]() - The system shall handle up to 1,000 transactions
-- [NFR5]() - The system shall ensure unique IDs
+- [NFR1](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/26) - The system shall persist data between sessions
+- [NFR2](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/27) - The system shall load data in under 2 seconds
+- [NFR3](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/28) - The system shall prevent invalid numeric input
+- [NFR4](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/29) - The system shall handle up to 1,000 transactions
+- [NFR5](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/30) - The system shall ensure unique IDs
