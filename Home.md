@@ -116,7 +116,8 @@ What the system must achieve to deliver value.
 
 ## 0.5 - Prototype
 
-[Prototype]()
+A basic prototype to demonstrate the console UI and some use cases:
+[Prototype](https://github.com/adamhuston/CS690-Project-BillSplitting/wiki/Prototype)
 
 ## 0.6 - Prioritization
 
