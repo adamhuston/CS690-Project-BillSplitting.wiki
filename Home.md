@@ -108,3 +108,25 @@ What the system must achieve to deliver value.
 - [NFR3](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/29) - The system shall prevent invalid numeric input
 - [NFR4](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/30) - The system shall handle up to 1,000 transactions
 - [NFR5](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/31) - The system shall ensure unique IDs
+
+## 0.4 - Constraints
+
+- The UI will be console-based
+- Dotnet latest version
+
+## 0.5 - Prototype
+
+[Prototype]()
+
+## 0.6 - Prioritization
+
+``BR1``
+`` |``
+`` |- UC1-``
+`` |   |-FR1``
+`` |   |-FR2``
+`` |   |-FR3``
+``.|   |-FR4``
+``|- UC2``
+``|- UC3``
+``|- UC4``
