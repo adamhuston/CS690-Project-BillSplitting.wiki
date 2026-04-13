@@ -1,4 +1,6 @@
-asdf
+# Activity Diagram
+
+Illustrating key user activities
 
 ## Record a Debt
 <img width="1105" height="257" alt="activity flow diagram demonstrating the record a debt activity" src="https://github.com/user-attachments/assets/1f571f98-97cc-492a-9d01-ddaee8706a27" />
