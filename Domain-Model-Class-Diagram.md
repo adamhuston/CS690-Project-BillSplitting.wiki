@@ -1,6 +1,6 @@
 # Class Diagram
 
-<img width="570" height="315" alt="domains" src="https://github.com/user-attachments/assets/d0845b17-a819-4a54-ae3d-1210730f650b" />
+<img width="1219" height="747" alt="class diagram" src="https://github.com/user-attachments/assets/061077d8-8912-4255-bf47-41849d36ba53" />
 
 ## Core Domain Classes
 
