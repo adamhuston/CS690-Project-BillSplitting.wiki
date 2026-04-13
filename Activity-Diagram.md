@@ -13,3 +13,7 @@ Illustrating key user activities
 
 ## View Summary
 <img width="1179" height="259" alt="activity flow diagram demonstrating the summary activity" src="https://github.com/user-attachments/assets/0a123215-f157-41f6-b202-4c894e502a67" />
+
+## Review and Settle A Person's Debt
+<img width="1545" height="466" alt="activity flow diagram demonstrating settling a person's debt" src="https://github.com/user-attachments/assets/1c248384-d846-4bde-a704-f5fdf32eaf5e" />
+
