@@ -10,7 +10,7 @@
 
 ## Use
 
-1. Run the application (see Deployment instructions)
+1. Run the application (see [Deployment](/deployment) instructions)
 2. Enter the person ID
 3. Enter the amount owed
 4. Enter a date or press Enter for today
