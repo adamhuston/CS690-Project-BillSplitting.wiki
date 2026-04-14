@@ -26,6 +26,7 @@ dotnet BillSplittingUI.dll
 .\BillSplittingUI.exe
 ```
 
+### Dev Mode
 For acceptance test output, pass the `--dev` flag:
 
 *On macOS/Linux:*
