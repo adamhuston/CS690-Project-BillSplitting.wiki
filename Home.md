@@ -2,6 +2,11 @@
 
 A project for CS690
 
+- [Deployment Guide](Deployment)
+- [User Guide](User-Guide)
+- [Development Guide](Development)
+- [v1.0.0 Release](https://github.com/adamhuston/CS690-Project-BillSplitting/releases/tag/v1.0.0)
+
 ## 0.1 - Scenario
 
 "A day in the life of Jamie"
