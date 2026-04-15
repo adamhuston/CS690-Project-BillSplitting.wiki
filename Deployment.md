@@ -15,7 +15,9 @@ Extract the contents of the downloaded ZIP file to a folder on your computer.
 
 ## Running the Application
 
-Unzip the release, open a terminal in that folder, and run: 
+1. Unzip the release
+2. Open a terminal in that folder
+3. Run: 
 
 ### On macOS/Linux:
 
