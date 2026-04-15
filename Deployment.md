@@ -3,6 +3,9 @@
 ## Download
 
 Go to the Releases page on Github and download the latest release.
+
+v1.0.0 is here: [v1.0.0 Release](https://github.com/adamhuston/CS690-Project-BillSplitting/releases/tag/v1.0.0)
+
 Extract the contents of the downloaded ZIP file to a folder on your computer.
 
 ## Requirements
