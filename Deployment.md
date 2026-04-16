@@ -24,12 +24,14 @@ Extract the contents of the downloaded ZIP file to a folder on your computer.
 ### On macOS/Linux:
 
 ```bash
+cd publish
 dotnet BillSplittingUI.dll
 ```
 
 ### On Windows:
 
 ```powershell
+cd publish
 .\BillSplittingUI.exe
 ```
 
