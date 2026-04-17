@@ -4,7 +4,7 @@
 
 Go to the Releases page on Github and download the latest release.
 
-v1.0.0 is here: [v1.0.0 Release](https://github.com/adamhuston/CS690-Project-BillSplitting/releases/tag/v1.0.0)
+Latest version is here: [Latest Version](https://github.com/adamhuston/CS690-Project-BillSplitting/releases)
 
 To test run the application, be sure to use **BillSplittingv1_0_0.zip**, not the source files.
 
