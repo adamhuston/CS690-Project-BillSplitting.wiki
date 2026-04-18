@@ -7,10 +7,6 @@ dotnet build
 dotnet run --project BillSplittingUI
 ```
 
-Optional dev mode for more detailed output:
-```powershell
-dotnet run --project BillSplittingUI -- --dev
-```
 
 ## Creating a Release
 
