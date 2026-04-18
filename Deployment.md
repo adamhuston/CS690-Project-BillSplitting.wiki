@@ -6,7 +6,7 @@ Go to the Releases page on Github and download the latest release.
 
 Latest version is here: [Latest Version](https://github.com/adamhuston/CS690-Project-BillSplitting/releases)
 
-To test run the application, be sure to use **BillSplittingv1_0_0.zip**, not the source files.
+To test run the application, be sure to use **BillSplittingvx_y_z.zip**, not the source files.
 
 Extract the contents of the downloaded ZIP file to a folder on your computer.
 
@@ -17,7 +17,7 @@ Extract the contents of the downloaded ZIP file to a folder on your computer.
 
 ## Running the Application
 
-1. Unzip the release (_BillSplittingv1_0_0.zip_)
+1. Unzip the release
 2. Open a terminal in that folder
 3. Run: 
 
@@ -34,23 +34,3 @@ dotnet BillSplittingUI.dll
 cd publish
 .\BillSplittingUI.exe
 ```
-
-### Dev Mode
-For acceptance test output, pass the `--dev` flag:
-
-*On macOS/Linux:*
-
-```bash
-dotnet BillSplittingUI.dll -- --dev
-```
-
-*On Windows:*
-```powershell
-.\BillSplittingUI.exe --dev
-```
-
-## Notes
-
-- Data is stored in memory only - it resets each time you run the application.
-- Currency is hardcoded as USD for now
-- Person IDs are not validated against a person list yet
