@@ -102,7 +102,7 @@ What the system must achieve to deliver value.
 **UC4 Functional Requirements**
 - ✅[UC4-FR1](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/22) - The system shall display all outstanding debts (High)
 - ✅[UC4-FR2](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/23) - The system shall display the total amount owed to the user (Medium)
-- ⏭️[UC4-FR3](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/24) - The system shall display total amount the user owes others (Medium)
+- ⏭️[UC4-FR3](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/24) - The system shall display total amount the user owes others (Deferred)
 - ✅[UC4-FR4](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/25) - The system shall allow filtering by person (Medium)
 - ✅[UC4-FR5](https://github.com/adamhuston/CS690-Project-BillSplitting/issues/26) - The system shall display transaction history (High)
 
