@@ -10,18 +10,12 @@ dotnet run --project BillSplittingUI
 
 ## Creating a Release
 
-1. **Publish the application**:
-**Windows (64-bit)**
-`dotnet publish BillSplittingUI -c Release -r win-x64 --self-contained true -o ./publish/win-x64`
-
-**Linux (64-bit)**
-`dotnet publish BillSplittingUI -c Release -r linux-x64 --self-contained true -o ./publish/linux-x64`
-
-**macOS (Intel)**
-`dotnet publish BillSplittingUI -c Release -r osx-x64 --self-contained true -o ./publish/osx-x64`
-
-**macOS (Apple Silicon)**
-`dotnet publish BillSplittingUI -c Release -r osx-arm64 --self-contained true -o ./publish/osx-arm64`
+```
+dotnet publish BillSplittingUI -c Release -r win-x64 --self-contained false -o ./publish/win-x64
+dotnet publish BillSplittingUI -c Release -r linux-x64 --self-contained false -o ./publish/linux-x64
+dotnet publish BillSplittingUI -c Release -r osx-x64 --self-contained false -o ./publish/osx-x64
+dotnet publish BillSplittingUI -c Release -r osx-arm64 --self-contained false -o ./publish/osx-arm64
+```
 
 2. **On GitHub**:
    - Go to Releases → Draft a new release
