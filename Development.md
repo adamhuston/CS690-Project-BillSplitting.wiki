@@ -10,6 +10,7 @@ dotnet run --project BillSplittingUI
 
 ## Creating a Release
 
+Quick reference:
 ```
 dotnet publish BillSplittingUI -c Release -r win-x64 --self-contained false -o ./publish/win-x64
 dotnet publish BillSplittingUI -c Release -r linux-x64 --self-contained false -o ./publish/linux-x64
@@ -17,7 +18,7 @@ dotnet publish BillSplittingUI -c Release -r osx-x64 --self-contained false -o .
 dotnet publish BillSplittingUI -c Release -r osx-arm64 --self-contained false -o ./publish/osx-arm64
 ```
 
-## For Developers: Building Releases
+## Building Releases
 
 ### Publishing for All Platforms
 
